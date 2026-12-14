@@ -1,6 +1,6 @@
 # Photon cutoff selection and measurement planning for quantum cavity correlations
 
-Code, numerical data, and figures for the study by **Mohammad Javani, Clark Atlanta University**.
+Code, numerical data, and figures for photon-cutoff selection and measurement planning in quantum cavity models.
 
 The study tests an empirically calibrated photon-cutoff score across one- and two-emitter cavity configurations. It compares observation budgets for estimating the second-order correlation and deciding whether that correlation is below one, including finite readout-calibration and pilot uncertainty.
 
@@ -37,7 +37,7 @@ If your installation is invoked as `python3.14`, use `python3.14 -m venv .venv` 
 
 Verification checks `SHA256SUMS.json`, recomputes the central numerical summaries, checks source fingerprints and evidence-archive hashes, and confirms that all twelve figures are available in PNG, PDF, and SVG. Its new report is written to `reproduced/validation_record.json`.
 
-The manifest freezes the scientific inputs, figure-generation and verification code, supplied figures, and recorded results. Repository metadata such as this README and `CITATION.cff` can be customized separately.
+The manifest freezes the scientific inputs, figure-generation and verification code, supplied figures, and recorded results.
 
 ## Regenerate the figures
 
@@ -61,7 +61,6 @@ The schematic uses circuit labels **q0** and **q1**, mapped to physical qubits *
 | `code/verify_package.py` | Integrity and numerical-verification entry point |
 | `figures/` | Twelve figures in PNG, PDF, and editable SVG |
 | `validation_record.json` | Recorded numerical verification |
-| `CITATION.cff` | Citation for this software and data package |
 
 ## Original calculation stages
 
@@ -77,5 +76,6 @@ Upload the extracted contents so `README.md` is at the repository root. Include 
 
 Suggested commit message: `Add photon cutoff code, data, and figures`.
 
-The package version is **1.0.1**. Citation details are in `CITATION.cff`.
+The package version is **1.0.1**.
+
 
